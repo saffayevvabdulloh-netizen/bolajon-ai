@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFF8EC" />
+    <meta name="description" content="Zumrad — o'quvchilar uchun o'yin orqali o'rganish, o'qituvchilar uchun o'yin yaratish platformasi." />
+    <title>Zumrad</title>
+      <style>
+      html, body { margin: 0; background: #fff8ec; }
+      .boot { min-height: 100vh; display: grid; place-items: center; }
+      .boot svg { width: 72px; height: 72px; animation: boot-bob 1.2s ease-in-out infinite; }
+      @keyframes boot-bob { 50% { transform: translateY(-8px); } }
+      @media (prefers-reduced-motion: reduce) { .boot svg { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="boot" role="status" aria-label="Yuklanmoqda"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="36" rx="19" ry="18" fill="#1FB892" stroke="#1F2347" stroke-width="3.5"/><circle cx="25" cy="32" r="5" fill="#fff" stroke="#1F2347" stroke-width="2.5"/><circle cx="39" cy="32" r="5" fill="#fff" stroke="#1F2347" stroke-width="2.5"/><circle cx="26" cy="33" r="2" fill="#1F2347"/><circle cx="38" cy="33" r="2" fill="#1F2347"/><path d="M28 41l4 5 4-5z" fill="#FFC53D" stroke="#1F2347" stroke-width="2.5" stroke-linejoin="round"/></svg></div></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
